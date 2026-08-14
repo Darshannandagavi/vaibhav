@@ -37614,56 +37614,58 @@ class rM {
   }
 }
 const oM = [
-    {
-      id: 0,
-      name: "the iqic",
-      description: "Delivered a professional freelance project for a quality inspection company, creating a comprehensive business website",
-      image: "images/projects/theiqic.jpeg",
-      tags: ["javascript", "html", "css", "freelance"],
-      liveview: "https://theiqic.com/",
-      // github: "https://github.com/satvik9373/coffee-website-.git",
-      alt: "Coffee Shop Website",
-    },
-    {
-      id: 1,
-      name: "venchers campaign",
-      description: "a block-based photo sharing system inspired by the historic Million Dollar Homepage concept",
-      image: "images/projects/krushigram.png",
-      tags: ["react", "express", "multer", "googleAuth","Cloudinery"],
-      liveview: "https://venchers-campaign.vercel.app/",
-      alt: "venchers campaign",
-    },
-    {
-      id: 2,
-      name: "vapor ui",
-      description: "UI component library featuring 20+ reusable components, text animations, background animations, loading page elements, and interactive UI element ",
-      image: "images/projects/vaporui.jpeg",
-      tags: ["javascript", "react", "ui","framer"],
-      liveview: "https://vapor-ui.vercel.app/",
-      // github: "https://github.com/satvik9373/yoga-class.git",
-      alt: "Fitness Institute",
-    },
-    {
-      id: 3,
-      name: "Quick Labs",
-      description: "Quick labs is an LMS developed for teaching assistants at my university to provide lab solutions, manage materials, and support students.",
-      image: "images/projects/studybuddy.jpeg",
-      tags: ["javascript", "react", "mongodb", ""],
-      liveview: "http://quicklabs.fun/",
-      // github: "https://github.com/satvik9373/Think-Beyond-Marketing",
-      alt: "Digital Marketing Agency",
-    },
-    {
-      id: 4,
-      name: "Open Talk",
-      description: "Open Talk is a platform where people can share their achievements and hacks, allowing others to like or dislike them without needing an account.",
-      image: "images/projects/opentalk.jpeg",
-      tags: ["react", "mongodb", "express"],
-      liveview: "https://opentalk1.netlify.app/",
-      // github: "https://github.com/satvik9373/lms-websitee",
-      alt: "Affiliate Marketing and earning Website",
-    },
-  ],
+  {
+    id: 0,
+    name: "Project Management System",
+    description:
+      "Developed a full-stack project management application to manage projects, tasks, and users.",
+    image: "images/projects/opentalk.jpeg",
+    tags: ["javascript", "react", "express"],
+    liveview: "#",
+    alt: "Project Management System",
+  },
+  {
+    id: 1,
+    name: "Online Voting System",
+    description:
+      "Built a secure web-based voting system with authentication, vote validation, vote counting, and result display.",
+    image: "images/projects/studybuddy.jpeg",
+    tags: ["javascript", "html", "css"],
+    liveview: "#",
+    alt: "Online Voting System",
+  },
+ {
+    id: 2,
+    name: "Project Management System",
+    description:
+      "Developed a full-stack project management application to manage projects, tasks, and users.",
+    image: "images/projects/opentalk.jpeg",
+    tags: ["javascript", "react", "express"],
+    liveview: "#",
+    alt: "Project Management System",
+  },
+
+  {
+    id: 3,
+    name: "Quick Labs",
+    description:
+      "Quick labs is an LMS developed for teaching assistants to provide lab solutions and manage materials.",
+    image: "images/projects/studybuddy.jpeg",
+    tags: ["javascript", "react", "mongodb"],
+    liveview: "http://quicklabs.fun/",
+    alt: "Quick Labs",
+  },
+  {
+    id: 4,
+    name: "Open Talk",
+    description:
+      "A platform where users can share achievements and hacks with community reactions.",
+    image: "images/projects/opentalk.jpeg",
+    tags: ["react", "mongodb", "express"],
+    liveview: "https://opentalk1.netlify.app/",
+    alt: "Open Talk",
+  },
+],
   aM = {
     html: '<div class="work-item-tag" style="background: white; border: 1px solid #7C8594; color: #7C8594">HTML</div>',
     css: '<div class="work-item-tag" style="background: white; border: 1px solid #7C8594; color: #7C8594">CSS</div>',
@@ -39292,6 +39294,7 @@ class yM {
         message: this.fields[2].input.value,
       }),
     });
+
     this.showResult(e);
   }
   hideAllContainers() {
